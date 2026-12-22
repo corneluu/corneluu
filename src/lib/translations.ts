@@ -3,6 +3,7 @@ import { Language } from "@/types";
 export interface TranslationData {
     nav: {
         about: string;
+        services: string;
         projects: string;
         skills: string;
         experience: string;
@@ -33,6 +34,15 @@ export interface TranslationData {
             availabilityLabel: string;
             availabilityValue: string;
         };
+    };
+    services: {
+        heading: string;
+        lead: string;
+        items: Record<"sites" | "choirs" | "menus", { title: string; description: string }>;
+        clientLabel: string;
+        examplesLabel: string;
+        price: string;
+        cta: string;
     };
     projects: {
         heading: string;
@@ -98,6 +108,7 @@ export const translations: Record<Language, TranslationData> = {
     en: {
         nav: {
             about: "About",
+            services: "Services",
             projects: "Projects",
             skills: "Skills",
             experience: "Experience",
@@ -129,6 +140,31 @@ export const translations: Record<Language, TranslationData> = {
                 availabilityLabel: "Availability",
                 availabilityValue: "Open to work",
             },
+        },
+        services: {
+            heading: "What I can build for you",
+            lead: "I build websites for events, associations and small businesses, portals for choirs, and digital menus for restaurants and cafés.",
+            items: {
+                sites: {
+                    title: "Websites",
+                    description:
+                        "For an event, an association or a small business. People find what you do, your news, the programme or registration in one place.",
+                },
+                choirs: {
+                    title: "Choir portals",
+                    description:
+                        "Scores and rehearsal audio for each voice, with search and downloads. I sing bass in a choir and run live sound, so I know how it works.",
+                },
+                menus: {
+                    title: "Digital menus",
+                    description:
+                        "Your restaurant or café menu, online. I've already made a bilingual one for an Italian restaurant in Timișoara.",
+                },
+            },
+            clientLabel: "Client",
+            examplesLabel: "Built so far",
+            price: "Tell me what you need and I'll reply with a price.",
+            cta: "Ask for a quote",
         },
         projects: {
             heading: "Selected work",
@@ -214,7 +250,7 @@ export const translations: Record<Language, TranslationData> = {
                         "A sheet music portal for the Romanian choir at Medjugorje, with scores, audio for each voice and YouTube links.",
                 },
                 inctc: {
-                    title: "INCT 2026",
+                    title: "INCTC 2026",
                     description:
                         "The event website for the national meeting of Catholic youth choirs in Timișoara, with guests, venue, programme and registration.",
                 },
@@ -355,6 +391,7 @@ export const translations: Record<Language, TranslationData> = {
     ro: {
         nav: {
             about: "Despre mine",
+            services: "Servicii",
             projects: "Proiecte",
             skills: "Abilități",
             experience: "Experiență",
@@ -386,6 +423,31 @@ export const translations: Record<Language, TranslationData> = {
                 availabilityLabel: "Disponibilitate",
                 availabilityValue: "Disponibil pentru angajare",
             },
+        },
+        services: {
+            heading: "Ce pot face pentru tine",
+            lead: "Fac site-uri pentru evenimente, asociații și firme mici, portaluri pentru coruri și meniuri digitale pentru restaurante și cafenele.",
+            items: {
+                sites: {
+                    title: "Site-uri de prezentare",
+                    description:
+                        "Pentru un eveniment, o asociație sau o firmă mică. Oamenii găsesc într-un singur loc ce faci, noutățile, programul sau înscrierea.",
+                },
+                choirs: {
+                    title: "Portaluri pentru coruri",
+                    description:
+                        "Partituri și audio de repetiție pentru fiecare voce, cu căutare și descărcare. Cânt bas într-un cor și fac sunet live, deci știu cum merge.",
+                },
+                menus: {
+                    title: "Meniuri digitale",
+                    description:
+                        "Meniul restaurantului sau al cafenelei, online. Am făcut deja unul în două limbi pentru un restaurant italian din Timișoara.",
+                },
+            },
+            clientLabel: "Client",
+            examplesLabel: "Făcute până acum",
+            price: "Scrie-mi ce ai nevoie și îți răspund cu un preț.",
+            cta: "Cere o ofertă",
         },
         projects: {
             heading: "Proiecte selectate",
@@ -471,7 +533,7 @@ export const translations: Record<Language, TranslationData> = {
                         "Un portal de partituri pentru corul român de la Medjugorje, cu partituri, audio pentru fiecare voce și linkuri YouTube.",
                 },
                 inctc: {
-                    title: "INCT 2026",
+                    title: "INCTC 2026",
                     description:
                         "Site-ul evenimentului pentru întâlnirea națională a corurilor de tineret catolice din Timișoara, cu invitați, locație, program și înscriere.",
                 },
@@ -612,6 +674,7 @@ export const translations: Record<Language, TranslationData> = {
     de: {
         nav: {
             about: "Über mich",
+            services: "Leistungen",
             projects: "Projekte",
             skills: "Fähigkeiten",
             experience: "Erfahrung",
@@ -643,6 +706,31 @@ export const translations: Record<Language, TranslationData> = {
                 availabilityLabel: "Verfügbarkeit",
                 availabilityValue: "Offen für Jobangebote",
             },
+        },
+        services: {
+            heading: "Was ich für dich baue",
+            lead: "Ich baue Websites für Veranstaltungen, Vereine und kleine Betriebe, Portale für Chöre und digitale Speisekarten für Restaurants und Cafés.",
+            items: {
+                sites: {
+                    title: "Websites",
+                    description:
+                        "Für eine Veranstaltung, einen Verein oder einen kleinen Betrieb. Angebot, Neuigkeiten, Programm oder Anmeldung stehen an einem Ort.",
+                },
+                choirs: {
+                    title: "Chorportale",
+                    description:
+                        "Noten und Probenaudio für jede Stimme, mit Suche und Downloads. Ich singe Bass im Chor und mache Live-Ton, ich kenne also den Ablauf.",
+                },
+                menus: {
+                    title: "Digitale Speisekarten",
+                    description:
+                        "Die Karte deines Restaurants oder Cafés, online. Für ein italienisches Restaurant in Timișoara habe ich schon eine zweisprachige gemacht.",
+                },
+            },
+            clientLabel: "Kunde",
+            examplesLabel: "Bisher entstanden",
+            price: "Schreib mir, was du brauchst, und ich nenne dir einen Preis.",
+            cta: "Angebot anfragen",
         },
         projects: {
             heading: "Ausgewählte Arbeiten",
@@ -728,7 +816,7 @@ export const translations: Record<Language, TranslationData> = {
                         "Ein Notenportal für den rumänischen Chor in Medjugorje, mit Noten, Audio für jede Stimme und YouTube-Links.",
                 },
                 inctc: {
-                    title: "INCT 2026",
+                    title: "INCTC 2026",
                     description:
                         "Die Veranstaltungswebsite für das nationale Treffen katholischer Jugendchöre in Timișoara, mit Gästen, Ort, Programm und Anmeldung.",
                 },
@@ -869,6 +957,7 @@ export const translations: Record<Language, TranslationData> = {
     it: {
         nav: {
             about: "Chi sono",
+            services: "Servizi",
             projects: "Progetti",
             skills: "Competenze",
             experience: "Esperienza",
@@ -900,6 +989,31 @@ export const translations: Record<Language, TranslationData> = {
                 availabilityLabel: "Disponibilità",
                 availabilityValue: "Disponibile per lavoro",
             },
+        },
+        services: {
+            heading: "Cosa posso fare per te",
+            lead: "Realizzo siti per eventi, associazioni e piccole attività, portali per cori e menu digitali per ristoranti e caffè.",
+            items: {
+                sites: {
+                    title: "Siti vetrina",
+                    description:
+                        "Per un evento, un'associazione o una piccola attività. Chi visita trova in un unico posto cosa fai, le notizie, il programma o le iscrizioni.",
+                },
+                choirs: {
+                    title: "Portali per cori",
+                    description:
+                        "Spartiti e audio per le prove per ogni voce, con ricerca e download. Canto come basso in un coro e curo l'audio dal vivo, quindi so come funziona.",
+                },
+                menus: {
+                    title: "Menu digitali",
+                    description:
+                        "Il menu del tuo ristorante o caffè, online. Ne ho già fatto uno in due lingue per un ristorante italiano di Timișoara.",
+                },
+            },
+            clientLabel: "Cliente",
+            examplesLabel: "Già realizzati",
+            price: "Scrivimi di cosa hai bisogno e ti rispondo con un prezzo.",
+            cta: "Chiedi un preventivo",
         },
         projects: {
             heading: "Lavori selezionati",
@@ -985,7 +1099,7 @@ export const translations: Record<Language, TranslationData> = {
                         "Un portale di spartiti per il coro romeno di Medjugorje, con spartiti, audio per ogni voce e link YouTube.",
                 },
                 inctc: {
-                    title: "INCT 2026",
+                    title: "INCTC 2026",
                     description:
                         "Il sito dell'incontro nazionale dei cori giovanili cattolici a Timișoara, con ospiti, luogo, programma e iscrizioni.",
                 },

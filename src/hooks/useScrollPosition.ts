@@ -30,7 +30,7 @@ export function useScrollPosition() {
     }, [handleScroll]);
 
     useEffect(() => {
-        const sectionIds = ["about", "projects", "skills", "experience", "hobbies", "contact"];
+        const sectionIds = ["about", "services", "projects", "skills", "experience", "hobbies", "contact"];
         const observer = new IntersectionObserver(
             (entries) => {
                 // Track all intersecting entries and pick the one with the highest intersection ratio
@@ -41,7 +41,7 @@ export function useScrollPosition() {
                     }
                 });
             },
-            { threshold: 0.1, rootMargin: "-20% 0px -70% 0px" }
+            { rootMargin: "-20% 0px -70% 0px" }
         );
 
         sectionIds.forEach((id) => {

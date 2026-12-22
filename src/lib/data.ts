@@ -237,7 +237,7 @@ export const projects: Project[] = [
     },
     {
         id: "inctc",
-        title: "INCT 2026",
+        title: "INCTC 2026",
         description:
             "The event website for the national meeting of Catholic youth choirs in Timișoara, with guests, venue, programme and registration.",
         image: "/corneluu/images/projects/inctc.png",

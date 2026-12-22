@@ -15,6 +15,7 @@ export default function Navigation() {
 
     const navItems = [
         { label: t.nav.about, href: "#about" },
+        { label: t.nav.services, href: "#services" },
         { label: t.nav.projects, href: "#projects" },
         { label: t.nav.skills, href: "#skills" },
         { label: t.nav.experience, href: "#experience" },
@@ -96,7 +97,7 @@ export default function Navigation() {
             {isMobileMenuOpen && (
                 <div
                     id="mobile-menu"
-                    className="fixed inset-0 z-40 flex flex-col bg-background px-6 pb-8 pt-24 lg:hidden"
+                    className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-background px-6 pb-8 pt-24 lg:hidden"
                 >
                     <div className="flex flex-col">
                         {navItems.map((link) => (
@@ -114,7 +115,7 @@ export default function Navigation() {
                             </button>
                         ))}
                     </div>
-                    <div className="mt-auto">
+                    <div className="mt-auto pt-6">
                         <LanguageSelector isMobile />
                     </div>
                 </div>

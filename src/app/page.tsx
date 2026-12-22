@@ -1,6 +1,7 @@
 import Navigation from "@/app/components/Navigation";
 import Hero from "@/app/sections/Hero";
 import About from "@/app/sections/About";
+import Services from "@/app/sections/Services";
 import Projects from "@/app/sections/Projects";
 import Skills from "@/app/sections/Skills";
 import Experience from "@/app/sections/Experience";
@@ -16,6 +17,7 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <About />
+        <Services />
         <Projects />
         <Skills />
         <Experience />
